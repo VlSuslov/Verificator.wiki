@@ -35,4 +35,13 @@
 </td>
 </tr>
 </tbody>
+</tbody>
+<tbody>
+<tr class="altColor">
+<td >[[SpecificationException]]</a></td>
+<td class="colLast">
+<div class="block">Представляет ошибки найденные в файле спецификации specification.xml</div>
+</td>
+</tr>
+</tbody>
 </table>
