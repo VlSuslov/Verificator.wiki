@@ -1,4 +1,4 @@
-[[verificator]]
+[[verificator.]]
 
 <div class="header">
 <h1 title="Package" class="title">Package&nbsp;verificator.managers</h1>
