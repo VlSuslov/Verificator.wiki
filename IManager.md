@@ -29,7 +29,7 @@
 <th class="colLast" scope="col">Method and Description</th>
 </tr>
 <tr id="i0" class="altColor">
-<td class="colFirst"><code>[[Account]]</code></td>
+<td class="colFirst">[[Account]]</td>
 <td class="colLast"><code><span class="memberNameLink"><a href="#CreateAccount-java.lang.String-">CreateAccount</a></span>(java.lang.String&nbsp;file)</code>&nbsp;</td>
 </tr>
 </tbody></table>
@@ -53,8 +53,8 @@
 <ul class="blockListLast">
 <li class="blockList">
 <h4>CreateAccount</h4>
-<pre>[[Account]]&nbsp;CreateAccount(java.lang.String&nbsp;file)
-               throws java.io.IOException</pre>
+[[Account]]&nbsp;CreateAccount(java.lang.String&nbsp;file)
+               throws java.io.IOException
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>file</code> - Путь к файлу в формате XLS содержащему требуемые данные</dd>
