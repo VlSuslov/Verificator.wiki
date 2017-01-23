@@ -1,4 +1,4 @@
-[[verificator]]
+[[verificator.]]
 <div class="header">
 <h2 title="Class Account" class="title">Class Account</h2>
 </div>
