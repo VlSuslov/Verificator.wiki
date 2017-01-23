@@ -1,6 +1,5 @@
 [[verificator]]
 <div class="header">
-<div class="subTitle">verificator</div>
 <h2 title="Class Account" class="title">Class Account</h2>
 </div>
 <div class="contentContainer">
