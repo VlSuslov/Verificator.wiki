@@ -61,7 +61,7 @@
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>заполненный из файла объект Account</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
-<dd><code>IOException-если</code> - требуемое поле пусто</dd>
+<dd><code>IOException</code>-если требуемое поле пусто</dd>
 <dd><code>java.io.IOException</code></dd>
 </dl>
 </li>
