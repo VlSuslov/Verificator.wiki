@@ -64,7 +64,7 @@ implements verificator.verificators.IVerificator</pre>
 </tr>
 <tr id="i0" class="altColor">
 <td class="colFirst"><code>java.util.ArrayList&lt;java.lang.String&gt;</code></td>
-<td class="colLast"><code><span class="memberNameLink"><a href="../../verificator/verificators/Verificator.html#Verificate-verificator.Account-">Verificate</a></span>(verificator.Account&nbsp;account)</code>
+<td class="colLast"><code><span class="memberNameLink"><a href="#Verificate">Verificate</a></span>(verificator.Account&nbsp;account)</code>
 <div class="block">Проверяет объект Account на корректность по правилам описанным в файле
  specification.xml</div>
 </td>
@@ -127,7 +127,7 @@ implements verificator.verificators.IVerificator</pre>
 <!--   -->
 </a>
 <h3>Method Detail</h3>
-<a name="Verificate-verificator.Account-">
+<a name="Verificate">
 <!--   -->
 </a>
 <ul class="blockListLast">
