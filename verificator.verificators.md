@@ -1,4 +1,4 @@
-[[verificator.]]
+[[verificator.|Home]]
 <div >
 <h1 >Package&nbsp;verificator.verificators</h1>
 </div>
