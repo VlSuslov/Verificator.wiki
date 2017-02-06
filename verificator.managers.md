@@ -15,7 +15,7 @@
 <tr class="altColor">
 <td class="colFirst">[[IManager]]</td>
 <td class="colLast">
-<div class="block">Интерфейс модуля отвечающего за создание объекта аккаунта из файла</div>
+<div class="block">Интерфейс модуля отвечающего за считывания данных аккаунтов из файла</div>
 </td>
 </tr>
 </tbody>
@@ -31,7 +31,7 @@
 <tr class="altColor">
 <td class="colFirst">[[XLSManager]]</td>
 <td class="colLast">
-<div class="block">класс для создания экземпляра Account из файла</div>
+<div class="block">класс для работы c XLS файлом</div>
 </td>
 </tr>
 </tbody>
