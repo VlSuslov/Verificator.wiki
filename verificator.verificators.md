@@ -31,7 +31,7 @@
 <tr class="altColor">
 <td >[[Verificator]]</a></td>
 <td class="colLast">
-<div class="block">класс для верификации объекта Account</div>
+<div class="block">Создает экземпляр объекта и проверяет на корректность файл</div>
 </td>
 </tr>
 </tbody>
