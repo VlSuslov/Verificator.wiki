@@ -23,7 +23,7 @@
 public class <span class="typeNameLabel">XLSManager</span>
 extends java.lang.Object
 implements [[IManager]]
-<div class="block">класс для создания экземпляра Account из файла</div>
+<div class="block"> Создает экземпляр словаря из соответсвующих значений аккаунтов по каждому полю из заданного файла</div>
 </li>
 </ul>
 </div>
@@ -60,9 +60,9 @@ implements [[IManager]]
 <th class="colLast" scope="col">Method and Description</th>
 </tr>
 <tr id="i0" class="altColor">
-<td class="colFirst">[[Account]]</td>
+<td class="colFirst"><code>Dictionary<String, ArrayList<String>></code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="#CreateAccount-java.lang.String-">CreateAccount</a></span>(java.lang.String&nbsp;file)</code>
-<div class="block">Создает экземпляр Account из заданного файла</div>
+<div class="block">Создает экземпляр словаря из соответсвующих значений аккаунтов по каждому полю из заданного файла</div>
 </td>
 </tr>
 </tbody></table>
@@ -112,14 +112,14 @@ implements [[IManager]]
 <h4>CreateAccount</h4>
 public&nbsp;[[Account]]&nbsp;CreateAccount(java.lang.String&nbsp;file)
                       throws java.io.IOException
-<div class="block">Создает экземпляр Account из заданного файла</div>
+<div class="block">Создает экземпляр словаря из соответсвующих значений аккаунтов по каждому полю из заданного файла</div>
 <dl>
 <dt><span class="overrideSpecifyLabel">Specified by:</span></dt>
 <dd><code><a href="#CreateAccount-java.lang.String-">CreateAccount</a></code>&nbsp;in interface&nbsp;[[IManager]]</dd>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>file</code> - Путь к файлу в формате XLS содержащему требуемые данные</dd>
 <dt><span class="returnLabel">Returns:</span></dt>
-<dd>заполненный из файла объект Account</dd>
+<dd>Словарь из соответсвующих значений аккаунтов по каждому полю</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>IOException</code> -если требуемое поле пусто</dd>
 <dd><code>java.io.IOException</code></dd>
