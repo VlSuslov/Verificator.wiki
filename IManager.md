@@ -9,7 +9,7 @@
 <hr>
 <br>
 <pre>public interface <span class="typeNameLabel">IManager</span></pre>
-<div class="block">Интерфейс модуля отвечающего за создание объекта аккаунта из файла</div>
+<div class="block">Интерфейс модуля отвечающего за считывания данных аккаунтов из файла</div>
 </li>
 </ul>
 </div>
@@ -53,13 +53,13 @@
 <ul class="blockListLast">
 <li class="blockList">
 <h4>CreateAccount</h4>
-[[Account]]&nbsp;CreateAccount(java.lang.String&nbsp;file)
+Dictionary<String, ArrayList<String>> &nbsp;CreateAccount(java.lang.String&nbsp;file)
                throws java.io.IOException
 <dl>
 <dt><span class="paramLabel">Parameters:</span></dt>
 <dd><code>file</code> - Путь к файлу в формате XLS содержащему требуемые данные</dd>
 <dt><span class="returnLabel">Returns:</span></dt>
-<dd>заполненный из файла объект Account</dd>
+<dd>Словарь из соответсвующих значений аккаунтов по каждому полю</dd>
 <dt><span class="throwsLabel">Throws:</span></dt>
 <dd><code>IOException</code>-если требуемое поле пусто</dd>
 <dd><code>java.io.IOException</code></dd>
