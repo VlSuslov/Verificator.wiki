@@ -90,6 +90,10 @@ public&nbsp;java.util.ArrayList&lt;java.lang.String[]&gt;&nbsp;&nbsp;check(Strin
 <dd><code>fieldName</code> -   название проверяемого поля</dd>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>cписок найденых ошибок</dd>
+<dt><span class="returnLabel">Throws:</span></dt>
+<dd>SpecificationException-Если
+ есть нарушение в требованиях к структуре файла
+ specification.xml</dd>
 </dl>
 </li>
 </ul>
