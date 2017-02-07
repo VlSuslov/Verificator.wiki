@@ -23,7 +23,7 @@
 <pre>public class <span class="typeNameLabel">Verificator</span>
 extends java.lang.Object
 implements verificator.verificators.IVerificator</pre>
-<div class="block">класс для верификации объекта Account</div>
+<div class="block">Создает экземпляр объекта и проверяет на корректность файл</div>
 </li>
 </ul>
 </div>
@@ -65,8 +65,8 @@ implements verificator.verificators.IVerificator</pre>
 <tr id="i0" class="altColor">
 <td class="colFirst"><code>java.util.ArrayList&lt;java.lang.String&gt;</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="#Verificate">Verificate</a></span>(verificator.Account&nbsp;account)</code>
-<div class="block">Проверяет объект Account на корректность по правилам описанным в файле
- specification.xml</div>
+<div class="block">Создает экземпляр объекта и проверяет на корректность файл
+	specification.xml</div>
 </td>
 </tr>
 </tbody></table>
@@ -134,13 +134,14 @@ implements verificator.verificators.IVerificator</pre>
 <li class="blockList">
 <h4>Verificate</h4>
 <pre>public&nbsp;java.util.ArrayList&lt;java.lang.String&gt;&nbsp;Verificate(verificator.Account&nbsp;account)</pre>
-<div class="block">Проверяет объект Account на корректность по правилам описанным в файле
- specification.xml</div>
+<div class="block">Проверяет набор данных на корректность по правилам описанным в файле
+	 specification.xml</div>
 <dl>
 <dt><span class="overrideSpecifyLabel">Specified by:</span></dt>
 <dd><code>Verificate</code>&nbsp;in interface&nbsp;<code>verificator.verificators.IVerificator</code></dd>
 <dt><span class="paramLabel">Parameters:</span></dt>
-<dd><code>account</code> - проверяемый объект Account</dd>
+<dd><code>account</code> - column проверяемые поля аккаунтов</dd>
+<dd><code>account</code> - data название проверяемого поля</dd>
 <dt><span class="returnLabel">Returns:</span></dt>
 <dd>cписок найденых ошибок</dd>
 </dl>
