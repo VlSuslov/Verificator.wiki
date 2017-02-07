@@ -34,7 +34,7 @@
 </td>
 </tr>
 </tbody>
-</table><tbody>
+<tbody>
 <tr class="altColor">
 <td class="colFirst">[[ComplexChecker]]</td>
 <td class="colLast">
@@ -50,4 +50,5 @@
 </td>
 </tr>
 </tbody>
+</table>
 </div>
