@@ -60,7 +60,7 @@ implements [[IManager]]
 <th class="colLast" scope="col">Method and Description</th>
 </tr>
 <tr id="i0" class="altColor">
-<td class="colFirst"><code>Dictionary<String, ArrayList<String>></code></td>
+<td class="colFirst"><code>[[Account]]</code></td>
 <td class="colLast"><code><span class="memberNameLink"><a href="#CreateAccount-java.lang.String-">CreateAccount</a></span>(java.lang.String&nbsp;file)</code>
 <div class="block">Создает экземпляр словаря из соответсвующих значений аккаунтов по каждому полю из заданного файла</div>
 </td>
