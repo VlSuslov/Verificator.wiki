@@ -16,7 +16,7 @@
 <li class="blockList">
 <dl>
 <dt>All Implemented Interfaces:</dt>
-<dd>[[IManager]]</dd>
+<dd>[[IChecker]]</dd>
 </dl>
 <hr>
 <br>
